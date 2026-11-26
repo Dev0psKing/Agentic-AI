@@ -22,8 +22,8 @@ _To be filled in after reviewing the source materials. Do not infer the official
 - [ ] Review the presentation.
 - [ ] Record the official week title and learning objectives.
 - [ ] Add a concise resource summary to `resource-notes.md`.
-- [ ] Record questions, lessons, and practical work in `learning-log.md`.
+- [ ] Record questions and key takeaways in `resource-notes.md`.
 
 ## Related files
 
-- [Resource notes](resource-notes.md)
+- [Resource notes](<Week 1 resources/resource-notes.md>)

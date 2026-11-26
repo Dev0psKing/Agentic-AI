@@ -60,17 +60,28 @@ This repository organizes resources for a 24-week Agentic AI training journey. I
 └── weeks/
     ├── week-01/
     │   ├── README.md
-    │   ├── resource-notes.md
-    │   └── learning-log.md
+    │   └── Week 1 resources/          # PDFs and resource-notes.md
     ├── week-02/
     │   ├── README.md
+    │   └── resources/                 # PDFs and resource-notes.md
+    ├── week-03/
+    │   ├── README.md
     │   ├── resource-notes.md
-    │   └── learning-log.md
-    └── week-03-to-24/
+    │   └── lesson and resource folders
+    ├── week-04/
+    │   ├── README.md
+    │   ├── resource-notes.md
+    │   └── Week 4/                    # Full course guide and materials
+    ├── week-05/
+    │   ├── README.md
+    │   ├── resource-notes.md
+    │   └── Week 5/                    # Full course guide, examples, and database
+    └── week-06/ ... week-24/
         ├── README.md
-        ├── resource-notes.md
-        └── learning-log.md
+        └── resource-notes.md
 ```
+
+Weeks 06 through 24 contain placeholder files only. They are waiting for the official materials; no topics or outcomes are claimed for them.
 
 
 

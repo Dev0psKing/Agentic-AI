@@ -1,10 +1,8 @@
-# Weekly Resource Template
+# Week 24 - Awaiting Resources
 
-Copy this folder for each upcoming week and rename it `week-03`, `week-04`, and so on through `week-24`.
-
-**Official week title:**  
+**Official week title:** To be confirmed from the official materials  
 **Status:** Not started  
-**Date / schedule:**  
+**Date / schedule:** Week 24 of 24
 
 ## Learning objectives
 
@@ -20,6 +18,12 @@ Copy this folder for each upcoming week and rename it `week-03`, `week-04`, and 
 
 - [ ] Review all assigned resources.
 - [ ] Complete the hands-on task.
-- [ ] Record notes and questions.
+- [ ] Record notes and questions in `resource-notes.md`.
 - [ ] Link any personal deliverable.
 - [ ] Update the roadmap.
+
+## Related files
+
+- [Resource notes](resource-notes.md)
+- [24-week roadmap](../../ROADMAP.md)
+- [Back to the program overview](../../README.md)

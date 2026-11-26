@@ -17,7 +17,7 @@
 
 The **Agentic AI Field Guide** is a 24-week learning journey that collects, organizes, and tracks the resources, hands-on exercises, and personal study notes behind an agentic artificial intelligence training program.
 
-This repository is not a course itself. It is a field guide - a living index that points to the original source materials (slides, documents, videos, repositories) and keeps a personal record of what was learned, what was practiced, and what still needs clarification.
+This repository is a field guide - a living index that points to the original source materials (slides, documents, videos, repositories) and keeps a personal record of what was learned, what was practiced, and what still needs clarification. Weeks 3 through 5 also contain local copies of the supplied course materials, so their lessons and exercises can be studied directly in the repository.
 
 It exists to answer one question for every week of the program:
 
@@ -29,13 +29,15 @@ If you are stepping into this program for the first time, start at [Week 01](age
 
 ## The 24-Week Journey
 
-The guide is organized into 24 weeks, each with its own folder under `agentic-ai-24-week/weeks/`. Every week contains three files:
+The guide is organized into 24 weeks, each with its own folder under `agentic-ai-24-week/weeks/`. Week folders share a common starting point but differ in how much material has been supplied:
 
-| File | Purpose |
+| Path | Purpose |
 |------|---------|
-| `README.md` | Resource index - links to the week's slides, documents, and repositories, plus review status |
+| `README.md` | Week landing page - resource index, learning objectives, lesson map, and review status |
 | `resource-notes.md` | Personal notes on what each resource covers, key takeaways, and open questions |
-| `learning-log.md` | Dated log of what was studied, practiced, and delivered that week |
+| Material folders | Lesson notes, slides, worked examples, exercises, code, and databases for the week |
+
+Weeks 1 and 2 keep their notes inside a materials folder (`Week 1 resources/` and `resources/`). Weeks 3 through 5 keep `resource-notes.md` at the week root alongside their lesson folders. Always start with the week's `README.md`.
 
 ### Current progress
 
@@ -48,7 +50,7 @@ The guide is organized into 24 weeks, each with its own folder under `agentic-ai
 | [Week 05](agentic-ai-24-week/weeks/week-05/README.md) | Python database integration materials added; review in progress | [View resources](agentic-ai-24-week/weeks/week-05/README.md) |
 | Weeks 06–24 | Not yet supplied | Reserved for future resources |
 
-Weeks 01 and 02 have their source links recorded, but their official topics, learning objectives, and contents have not yet been verified against the source materials. Weeks 03 through 05 now contain the Python fundamentals, OOP and file handling, and database integration materials with local resource indexes, but the lessons and exercises still need to be worked through and reviewed. Weeks 06 through 24 are reserved - their folders and templates exist, but they are waiting for the official curriculum to be supplied.
+Weeks 01 and 02 have their source links recorded, but their official topics, learning objectives, and contents have not yet been verified against the source materials. Weeks 03 through 05 now contain the Python fundamentals, OOP and file handling, and database integration materials with local resource indexes, but the lessons and exercises still need to be worked through and reviewed. Weeks 06 through 24 are reserved - their folders and placeholder files exist, but they are waiting for the official curriculum to be supplied.
 
 The full tracking roadmap lives at [agentic-ai-24-week/ROADMAP.md](agentic-ai-24-week/ROADMAP.md).
 
@@ -59,10 +61,10 @@ The full tracking roadmap lives at [agentic-ai-24-week/ROADMAP.md](agentic-ai-24
 Whether you are a learner, a reviewer, or a contributor, follow these steps:
 
 1. **Open the relevant week** in `agentic-ai-24-week/weeks/`.
-2. **Start with that week's `README.md`** - it lists the official source materials and their review status.
+2. **Start with that week's `README.md`** - it lists the source materials, lessons, and review status.
 3. **Open the linked source materials** - slides, documents, videos, or repositories. Always prefer the original source.
 4. **Complete the hands-on activity** - each week includes practical exercises or deliverables to work through.
-5. **Record your own notes** - write what you learned in `resource-notes.md` and log your practice in `learning-log.md`.
+5. **Record your own notes** - write what you learned, what you practiced, and what still needs clarification in `resource-notes.md`.
 6. **Update the checklist and status** - mark items complete and update the roadmap when you finish a week.
 
 Never claim a resource is completed or reviewed until you have actually opened and worked through it.
@@ -71,7 +73,7 @@ Never claim a resource is completed or reviewed until you have actually opened a
 
 ## Weekly Resources
 
-Each week's `README.md` contains a resource index table with four columns:
+Each week's `README.md` records the week's source materials and review status. Depending on the week, it may use a resource index table, a full lesson map, or both. Resource index tables use these columns:
 
 | Column | What it means |
 |--------|---------------|
@@ -114,25 +116,36 @@ To keep this guide trustworthy and useful, every contribution should follow thes
 ```text
 .
 ├── README.md                              # This file - the field guide overview
-├── agentic-ai-24-week/                    # The 24-week program scaffold
-│   ├── README.md                          # Week-by-week program overview
+├── CONTRIBUTING.md                        # Contribution process and weekly checklist
+├── setup_repo.py                          # Creates missing week placeholders; never overwrites
+├── agentic-ai-24-week/                    # The 24-week program
+│   ├── README.md                          # Program overview and progress table
 │   ├── ROADMAP.md                         # 24-week tracking roadmap
 │   └── weeks/
 │       ├── week-01/
 │       │   ├── README.md                  # Week 1 resource index
-│       │   ├── resource-notes.md          # Week 1 personal notes
-│       │   └── learning-log.md            # Week 1 dated learning log
+│       │   └── Week 1 resources/          # PDFs and resource-notes.md
 │       ├── week-02/
 │       │   ├── README.md                  # Week 2 resource index
-│       │   ├── resource-notes.md          # Week 2 personal notes
-│       │   └── learning-log.md            # Week 2 dated learning log
-│       └── week-03-to-24/
-│           ├── README.md                  # Template for future weeks
-│           ├── resource-notes.md          # Template notes
-│           └── learning-log.md            # Template log
+│       │   └── resources/                 # PDFs and resource-notes.md
+│       ├── week-03/
+│       │   ├── README.md                  # Python fundamentals course guide
+│       │   ├── resource-notes.md          # Personal notes
+│       │   └── 01 - Introduction to Python/ ... more resources/
+│       ├── week-04/
+│       │   ├── README.md                  # OOP and file handling landing page
+│       │   ├── resource-notes.md          # Personal notes
+│       │   └── Week 4/                    # Full course guide and materials
+│       ├── week-05/
+│       │   ├── README.md                  # Database integration landing page
+│       │   ├── resource-notes.md          # Personal notes
+│       │   └── Week 5/                    # Full course guide, examples, and database
+│       └── week-06/ ... week-24/
+│           ├── README.md                  # Reserved week placeholder
+│           └── resource-notes.md          # Notes scaffold
 ```
 
-Each week from 03 to 24 is a copy of the `week-03-to-24/` template, renamed to match the week number (for example, `week-03`, `week-04`, and so on).
+Weeks 06 through 24 contain placeholder files only. They are waiting for the official materials; no topics or outcomes are claimed for them.
 
 ---
 
@@ -142,7 +155,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full process. In short:
 
 1. Fork the repository and create a new branch.
 2. Add or verify resources for a specific week.
-3. Update that week's `README.md`, `resource-notes.md`, and `learning-log.md`.
+3. Update that week's `README.md`, `resource-notes.md`, and any lesson index that points to the new material.
 4. Update the [roadmap](agentic-ai-24-week/ROADMAP.md) when a week's topic or status changes.
 5. Open a pull request with a clear description of what was added or verified.
 

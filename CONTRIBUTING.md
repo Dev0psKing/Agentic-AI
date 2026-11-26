@@ -88,34 +88,31 @@ After adding the link, open it and confirm it works. If it requires access you d
 
 ## Weekly File Checklist
 
-Each week folder (`agentic-ai-24-week/weeks/week-XX/`) should contain:
+Each week folder (`agentic-ai-24-week/weeks/week-XX/`) starts with:
 
-### `README.md` — Resource Index
+### `README.md` - Week Landing Page
 
 - [ ] Official week title (confirmed from source materials)
-- [ ] Status line (links recorded / verified / pending)
+- [ ] Status line (links recorded / materials added / review in progress)
 - [ ] Resource index table with: Resource, Type, Link, Review status, Last reviewed
 - [ ] Learning objectives (filled in after reviewing sources, not inferred)
 - [ ] Suggested workflow checklist
-- [ ] Links to `resource-notes.md` and `learning-log.md`
+- [ ] Links to `resource-notes.md` and the week's material folders
 
-### `resource-notes.md` — Personal Notes
+### `resource-notes.md` - Personal Notes
 
 - [ ] Official topic
 - [ ] Key concepts (added after review)
 - [ ] Notes by resource (link, purpose, useful takeaways, questions)
 - [ ] My summary (written in your own words)
 
-### `learning-log.md` — Dated Log
+### Week Materials
 
-- [ ] Date started
-- [ ] Date completed (when finished)
-- [ ] Status (Not started / In progress / Completed)
-- [ ] What I learned
-- [ ] What I practiced
-- [ ] Questions to revisit
-- [ ] Deliverable / evidence (notebook, code, screenshot, project — no confidential materials)
-- [ ] Next steps
+- [ ] Lesson notes, slides, worked examples, exercises, code, and databases live in the week folder or a nested course folder.
+- [ ] Keep the supplied structure intact. Add index links from `README.md` instead of renaming or flattening source files.
+- [ ] Record broken links, missing assets, or export artefacts in the week `README.md`.
+
+Weeks 1 and 2 keep `resource-notes.md` inside their materials folders. Weeks 3 through 5 keep it at the week root. Follow the existing layout of the week you are editing.
 
 ---
 
@@ -131,7 +128,7 @@ Edit the weekly progress table:
 
 | Week | Topic | Status |
 |------|-------|--------|
-| 03 | Agentic foundations | Verified |
+| 04 | Object-oriented programming and file handling | Materials added |
 
 Do not invent topics or outcomes. If the official materials have not been reviewed yet, leave the topic as "To verify from source materials."
 
@@ -141,7 +138,7 @@ Do not invent topics or outcomes. If the official materials have not been review
 
 Use exactly these values in review status columns:
 
-- `Not started` — not reviewed yet
+- `Not started` - not reviewed yet
 - `In progress` - currently studying
 - `Completed` - worked through the material
 - `Reviewed` - link and description checked

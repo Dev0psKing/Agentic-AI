@@ -22,9 +22,8 @@ _To be filled in after reviewing the source materials._
 - [ ] Replace the generic GitHub link with the exact repository URL.
 - [ ] Record the official week title and learning objectives.
 - [ ] Add a concise summary to `resource-notes.md`.
-- [ ] Record practical work and reflections in `learning-log.md`.
+- [ ] Record questions and reflections in `resource-notes.md`.
 
 ## Related files
 
-- [Resource notes](resource-notes.md)
-- [Learning log](learning-log.md)
+- [Resource notes](resources/resource-notes.md)
