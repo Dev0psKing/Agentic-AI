@@ -1,6 +1,6 @@
 # 24-Week Agentic AI Learning Roadmap
 
-This roadmap is a tracking scaffold, **not a claim about the official training curriculum**. Weeks 1 and 2 contain the resource links supplied so far, and their exact topics and outcomes must be confirmed from the linked materials. Week 3 contains the Python fundamentals course materials and is waiting to be reviewed.
+This roadmap is a tracking scaffold, **not a claim about the official training curriculum**. Weeks 1 and 2 contain the resource links supplied so far, and their exact topics and outcomes must be confirmed from the linked materials. Weeks 3 through 5 contain the Python fundamentals, OOP and file handling, and database integration materials, and they are waiting to be reviewed.
 
 ## Weekly progress
 
@@ -9,8 +9,8 @@ This roadmap is a tracking scaffold, **not a claim about the official training c
 | 01 | To verify from source materials | Links recorded |
 | 02 | To verify from source materials | Links recorded |
 | 03 | Python fundamentals | Materials added |
-| 04 | Awaiting resources | Not started |
-| 05 | Awaiting resources | Not started |
+| 04 | Object-oriented programming and file handling | Materials added |
+| 05 | Python database integration | Materials added |
 | 06 | Awaiting resources | Not started |
 | 07 | Awaiting resources | Not started |
 | 08 | Awaiting resources | Not started |

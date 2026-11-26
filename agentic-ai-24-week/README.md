@@ -4,13 +4,13 @@
 
 **A 24-week learning journey - organized resources, hands-on practice, and learning notes.**
 
-[Start Here](#start-here) · [24-Week Roadmap](ROADMAP.md) · [Weekly Resources](#weekly-resources) · [Contributing](CONTRIBUTING.md)
+[Start Here](#start-here) · [24-Week Roadmap](ROADMAP.md) · [Weekly Resources](#weekly-resources) · [Contributing](../CONTRIBUTING.md)
 
 </div>
 
 ---
 
-> **Project status:** In progress. Weeks 1–2 have resource links recorded, and Week 3 has Python fundamentals course materials added. Week 3 still needs to be worked through and reviewed; the topics and learning outcomes for Weeks 1–2 still need to be verified from the source materials.
+> **Project status:** In progress. Weeks 1–2 have resource links recorded, and Weeks 3–5 have course materials added for Python fundamentals, OOP and file handling, and database integration. The materials still need to be worked through and reviewed, and the topics and learning outcomes for Weeks 1–2 still need to be verified from the source materials.
 
 ## Start here
 
@@ -31,7 +31,9 @@ This repository organizes resources for a 24-week Agentic AI training journey. I
 | [Week 01](weeks/week-01/README.md) | Links recorded; topics to verify | Foundations / source materials |
 | [Week 02](weeks/week-02/README.md) | Links recorded; GitHub destination needs clarification | Slides and hands-on document |
 | [Week 03](weeks/week-03/README.md) | Python fundamentals materials added; review in progress | Lessons, worked examples, exercises, and supplemental slides |
-| Weeks 04–24 | Not yet supplied | Reserved for future resources |
+| [Week 04](weeks/week-04/README.md) | OOP and file handling materials added; review in progress | Lessons, worked examples, exercises, and diagrams |
+| [Week 05](weeks/week-05/README.md) | Python database integration materials added; review in progress | Lessons, practice tasks, examples, and SQLite database |
+| Weeks 06–24 | Not yet supplied | Reserved for future resources |
 
 ## Resource status key
 
